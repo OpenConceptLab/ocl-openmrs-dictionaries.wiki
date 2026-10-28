@@ -28,7 +28,7 @@ Pick each rule's options in the bar at the top. Each scenario shows what the exp
 ## Any concept
 
 The *Any concept* tab expands any CIEL or PIH concept, reading live from OCL with the same ranked list (PIH, then CIEL).
-- **It needs your OCL API token,** which you'll find on your OCL account page. The page sends the token only to api.openconceptlab.org. Tick "Remember token" to keep it in this browser; otherwise the page forgets it when you close it. The token never goes into the page's address.
+- **It needs your OCL API token,** which you'll find on your OCL account page. The token stays in the page's memory, goes only to api.openconceptlab.org, and is gone when you reload or close the page. It's never saved in the browser or put in the page's address. Other sites share the github.io address, and could read a saved token.
 - **It reads three things per concept:** the concept, its mappings, and the SAME-AS mappings to it from the other source. A large cascade can take a few seconds.
 
 ## Limits
