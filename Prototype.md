@@ -38,7 +38,7 @@ The *Any concept* tab expands any CIEL or PIH concept, reading live from OCL wit
 - **HEAD repo versions only.**
 - **"The collection only"** (Rule 1) assumes the collection contains nothing else yet.
 - **Rule 6 shows only the message** someone would see, not a working "add reference" dialog.
-- **The union (Rule 3)** follows one referenced concept per replacement. If two referenced concepts share a replacement, the second one's extra answers are missed. No scenario has this case.
+- **The union (Rule 3)** expands each replacement once. If referenced concepts in different branches resolve to the same replacement, only the first one reached contributes its extra answers and members. Siblings under the same parent are handled. No scenario has this case.
 
 ## The data and the code
 
