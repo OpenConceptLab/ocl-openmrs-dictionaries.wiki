@@ -2,12 +2,13 @@ The goal is to make collection-based dictionary management in OCL v3 usable for 
 
 This wiki is the working document for that effort, and it replaces the earlier Google Docs ([[Sources and history|Sources-and-History]]). Anyone invited as a collaborator can edit it.
 
-## Where things stand (October 2026)
+## Where things stand (November 2026)
 
 - Five [[Scenarios]] describe how a dictionary should expand when its concepts have equivalents in a higher-ranked source.
 - Six draft [[Rules]] resolve each scenario to a single expansion. Each rule lists the alternatives still under review.
 - In the [equivalency rules prototype](https://openconceptlab.github.io/ocl-openmrs-dictionaries/), you can switch each rule's options and see the result, for the five scenarios or for any CIEL or PIH concept.
-- **The main decision under review is Rule 3:** when a concept is replaced by its equivalent, does it bring the replacement's own answers and set members, or the referenced concept's?
+- **The squad reviews the rules in rounds, a scenario or two at a time.** Round 1 (25 November) covered scenarios 1 and 3. Round 2 takes scenario 4, Visit diagnoses. Outcomes are on [[Open questions|Open-Questions]].
+- **Round 1 in brief:** the swap in scenario 1 is right. Someone adding a concept that has an equivalent must choose which one to add. Still to check with the group: the concept they choose stays as chosen and brings its own answers, each swapped where PIH has an equivalent.
 
 ## Use cases
 

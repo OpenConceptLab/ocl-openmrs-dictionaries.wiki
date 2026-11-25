@@ -1,5 +1,7 @@
 Six rules are enough to resolve each of the [[Scenarios]] to a single expansion. Rules 1 and 2 make the first two rules from the earlier working document precise: "no equivalent duplicates" and "use the highest-ranked source". Rules 3 to 6 are new: without them, at least one scenario has more than one possible result.
 
+**Round 1 (25 November):** the squad decided that someone adding a concept with an equivalent must choose which one to add (Rules 5 and 6). Rule 3 has a proposal still to check with the group. See [[Open questions|Open-Questions]]. The rules below are still the drafts as first written.
+
 **These are drafts.** Where a scenario forces a choice, each rule takes a draft default and lists the alternatives. The [prototype](https://openconceptlab.github.io/ocl-openmrs-dictionaries/) has every alternative as an option, so you can see what it changes. The examples use the scenarios' ranked list: 1. PIH, 2. CIEL.
 
 | Rule | What it decides | Scenarios that need it |
